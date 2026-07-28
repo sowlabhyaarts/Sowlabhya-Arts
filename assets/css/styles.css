@@ -180,24 +180,28 @@ section { position: relative; }
   display: flex;
   align-items: center;
   gap: 12px;
+  padding: 8px 16px;
+  border-radius: 14px;
+  background: rgba(251, 245, 233, 0.82);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 8px 22px rgba(20, 10, 8, 0.18);
+  transition: var(--transition);
+}
+
+.nav.is-scrolled .brand {
+  padding: 0;
+  background: transparent;
+  backdrop-filter: none;
+  box-shadow: none;
 }
 
 .brand img {
-  height: 44px;
+  height: 68px;
   width: auto;
   transition: var(--transition);
 }
 
-.brand-text {
-  font-family: var(--font-display);
-  font-size: 1.3rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  color: var(--ivory);
-  transition: var(--transition);
-}
-
-.nav.is-scrolled .brand-text { color: var(--maroon-deep); }
+.nav.is-scrolled .brand img { height: 54px; }
 
 .nav-links {
   display: flex;
@@ -266,7 +270,7 @@ section { position: relative; }
   align-items: flex-end;
   position: relative;
   background: linear-gradient(180deg, rgba(22, 12, 8, 0.35) 0%, rgba(22, 12, 8, 0.35) 40%, rgba(20, 10, 8, 0.88) 100%),
-    url("../images/hero-temple.jpg") center 18% / cover no-repeat;
+    url("../images/hero-main.jpg") 55% 18% / cover no-repeat;
   padding-bottom: 90px;
 }
 
@@ -941,13 +945,7 @@ section { position: relative; }
   gap: 12px;
 }
 
-.footer-brand img { height: 38px; }
-
-.footer-brand span {
-  font-family: var(--font-display);
-  font-size: 1.15rem;
-  color: var(--ivory);
-}
+.footer-brand img { height: 46px; }
 
 .footer-links {
   display: flex;
