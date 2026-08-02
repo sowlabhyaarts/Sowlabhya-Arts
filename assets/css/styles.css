@@ -15,6 +15,7 @@
 
   --font-display: "Cormorant Garamond", "Georgia", serif;
   --font-body: "Mulish", "Segoe UI", sans-serif;
+  --font-devanagari: "Tiro Devanagari Sanskrit", "Cormorant Garamond", serif;
 
   --shadow-soft: 0 20px 45px rgba(76, 15, 15, 0.16);
   --transition: 0.4s cubic-bezier(0.22, 1, 0.36, 1);
@@ -282,6 +283,21 @@ section { position: relative; }
   pointer-events: none;
 }
 
+.hero-blessing {
+  position: absolute;
+  top: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  text-align: center;
+  font-family: var(--font-devanagari);
+  font-size: 0.9rem;
+  letter-spacing: 0.03em;
+  color: rgba(251, 245, 233, 0.75);
+  margin: 0;
+  white-space: nowrap;
+}
+
 .hero-content {
   position: relative;
   z-index: 2;
@@ -547,6 +563,31 @@ section { position: relative; }
   color: rgba(251, 245, 233, 0.82);
   margin-bottom: 20px;
   font-size: 1.03rem;
+}
+
+.heritage-quotes {
+  display: grid;
+  gap: 18px;
+  margin: 8px 0 28px;
+  padding-left: 18px;
+  border-left: 2px solid rgba(217, 171, 92, 0.4);
+}
+
+.verse-sanskrit {
+  font-family: var(--font-devanagari);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--gold-light);
+  margin: 0 0 6px;
+}
+
+.verse-meaning {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: rgba(251, 245, 233, 0.68);
+  margin: 0;
 }
 
 .academy-pillars {
@@ -1030,7 +1071,7 @@ section { position: relative; }
 
   .nav-toggle { display: flex; }
 
-  .hero { align-items: center; padding-bottom: 40px; }
+  .hero { align-items: flex-end; padding-bottom: 50px; }
   .scroll-cue { display: none; }
 
   .gallery-grid { columns: 2 200px; }
